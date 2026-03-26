@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&family=IM+Fell+English&display=swap');
+
+body {
+  background-color: #f0f2f5;
+  color: #1a1a1a;
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  line-height: 1.8;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+/* --- Cartes centrées --- */
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 500px;
+  margin: 20px auto;
+  padding: 40px;
+  text-align: center;
+}
+
+/* --- Photo ronde centrée --- */
+#hero img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 15px auto 20px auto;
+  border: 3px solid #7b8cde;
+}
+
+h1 {
+  color: #1a1a1a;
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 36px;
+  margin-bottom: 0;
+}
+
+h2 {
+  color: #7b8cde;
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+p {
+  font-family: 'Lora', serif;
+  font-size: 16px;
+  line-height: 1.9;
+  text-align: center;
+  color: #444;
+  margin-top: 0;
+}
+
+/* --- Bouton --- */
+a {
+  display: inline-block;
+  background-color: #7b8cde;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 6px;
+  margin-top: 15px;
+  font-family: 'Lora', serif;
+}
+
+a:hover {
+  background-color: #5a6abf;
+}
+
+/* --- Liens réseaux sociaux --- */
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  margin: 8px 0;
+}
+
+li a {
+  background-color: transparent;
+  color: #7b8cde;
+  font-family: 'IM Fell English', serif;
+  font-size: 18px;
+  padding: 0;
+  display: inline;
+}
+
+li a:hover {
+  text-decoration: underline;
+  background-color: transparent;
+}
